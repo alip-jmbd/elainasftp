@@ -1,0 +1,6 @@
+{
+  "name": "elaina.sftp",
+  "description": "Modern and smooth SFTP client with terminal, VS Code-like sidebar file manager, and built-in editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
